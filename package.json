@@ -1,0 +1,19 @@
+{
+  "name": "68gbxanh-api",
+  "version": "1.0.0",
+  "description": "68gbxanh.js chạy chuẩn trên Render",
+  "main": "68gbxanh.js",
+  "type": "module",
+  "scripts": {
+    "start": "node 68gbxanh.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.1",
+    "fastify": "^5.2.1",
+    "node-fetch": "^3.3.2",
+    "ws": "^8.18.0"
+  }
+}
